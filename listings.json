@@ -1,11 +1,16 @@
 [
   {
-    "listing": "/products/mktcatch/intro.html",
-    "items": []
-  },
-  {
-    "listing": "/projects/mhw/videos.html",
-    "items": []
+    "listing": "/projects/sanctuary_mhw/MBNMS.html",
+    "items": [
+      "/projects/sanctuary_mhw/overview.html",
+      "/projects/sanctuary_mhw/OCNMS.html",
+      "/projects/sanctuary_mhw/GFNMS.html",
+      "/projects/sanctuary_mhw/CBNMS.html",
+      "/projects/sanctuary_mhw/MBNMS.html",
+      "/projects/sanctuary_mhw/DSNMS.html",
+      "/projects/sanctuary_mhw/CINMS.html",
+      "/projects/sanctuary_mhw/calc.html"
+    ]
   },
   {
     "listing": "/projects/sanctuary_mhw/overview.html",
@@ -60,33 +65,25 @@
     ]
   },
   {
+    "listing": "/projects/mhw/videos.html",
+    "items": []
+  },
+  {
+    "listing": "/projects/mhw/prev.html",
+    "items": []
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/products/hci/hci.html"
+    ]
+  },
+  {
+    "listing": "/products/mktcatch/intro.html",
+    "items": []
+  },
+  {
     "listing": "/projects/sanctuary_mhw/CINMS.html",
-    "items": [
-      "/projects/sanctuary_mhw/overview.html",
-      "/projects/sanctuary_mhw/OCNMS.html",
-      "/projects/sanctuary_mhw/GFNMS.html",
-      "/projects/sanctuary_mhw/CBNMS.html",
-      "/projects/sanctuary_mhw/MBNMS.html",
-      "/projects/sanctuary_mhw/DSNMS.html",
-      "/projects/sanctuary_mhw/CINMS.html",
-      "/projects/sanctuary_mhw/calc.html"
-    ]
-  },
-  {
-    "listing": "/projects/sanctuary_mhw/MBNMS.html",
-    "items": [
-      "/projects/sanctuary_mhw/overview.html",
-      "/projects/sanctuary_mhw/OCNMS.html",
-      "/projects/sanctuary_mhw/GFNMS.html",
-      "/projects/sanctuary_mhw/CBNMS.html",
-      "/projects/sanctuary_mhw/MBNMS.html",
-      "/projects/sanctuary_mhw/DSNMS.html",
-      "/projects/sanctuary_mhw/CINMS.html",
-      "/projects/sanctuary_mhw/calc.html"
-    ]
-  },
-  {
-    "listing": "/projects/sanctuary_mhw/GFNMS.html",
     "items": [
       "/projects/sanctuary_mhw/overview.html",
       "/projects/sanctuary_mhw/OCNMS.html",
@@ -112,13 +109,16 @@
     ]
   },
   {
-    "listing": "/projects/mhw/prev.html",
-    "items": []
-  },
-  {
-    "listing": "/index.html",
+    "listing": "/projects/sanctuary_mhw/GFNMS.html",
     "items": [
-      "/products/hci/hci.html"
+      "/projects/sanctuary_mhw/overview.html",
+      "/projects/sanctuary_mhw/OCNMS.html",
+      "/projects/sanctuary_mhw/GFNMS.html",
+      "/projects/sanctuary_mhw/CBNMS.html",
+      "/projects/sanctuary_mhw/MBNMS.html",
+      "/projects/sanctuary_mhw/DSNMS.html",
+      "/projects/sanctuary_mhw/CINMS.html",
+      "/projects/sanctuary_mhw/calc.html"
     ]
   }
 ]
